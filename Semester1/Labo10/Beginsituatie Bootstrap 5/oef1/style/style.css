@@ -1,0 +1,11 @@
+.box {
+    background-color: lightgray;
+    min-height: 200px;
+    border: 10px solid white;
+}
+
+.box-dark {
+    background-color: gray;
+    min-height: 200px;
+    border: 10px solid white;
+}
